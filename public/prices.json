@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-07",
-  "updatedAt": "2026-12-07T13:39:29.711Z",
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T14:35:12.098Z",
   "prices": {
     "RX 9060 XT 16 ГБ": {
-      "average": 98670,
-      "count": 9,
+      "average": 98241,
+      "count": 8,
       "source": "KNS + GpuPrices",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/videokarty/_graficheskij-protsessor_rx-9060-xt/",
       "additionalUrl": "https://www.gpuprices.ru/series/rx-9060-xt",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "RX 9060 XT 8 ГБ": {
-      "average": 63813,
+      "average": 63761,
       "count": 3,
       "source": "KNS + GpuPrices",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/videokarty/_graficheskij-protsessor_rx-9060-xt/",
       "additionalUrl": "https://www.gpuprices.ru/series/rx-9060-xt",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "RX 9070": {
       "average": 128960,
@@ -25,308 +25,308 @@
       "date": "2026-12-02"
     },
     "RX 9070 XT": {
-      "average": 139033,
-      "count": 6,
+      "average": 135459,
+      "count": 5,
       "source": "KNS + GpuPrices",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/videokarty/_graficheskij-protsessor_rx-9070-xt/",
       "additionalUrl": "https://www.gpuprices.ru/series/rx-9070-xt",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "RX 9060": {
-      "average": 72496,
+      "average": 72410,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/videokarty/_graficheskij-protsessor_rx-9060/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "RX 7600": {
-      "average": 55772,
+      "average": 55706,
       "count": 4,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/videokarty/_graficheskij-protsessor_rx-7600/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     }
   },
   "cpuPrices": {
     "Ryzen 5 5600X": {
-      "average": 12209,
+      "average": 12195,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 5600": {
-      "average": 11746,
+      "average": 11732,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 5500": {
-      "average": 9851,
+      "average": 9840,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 7 5700X": {
-      "average": 15409,
+      "average": 15390,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 3 3200G": {
-      "average": 4842,
+      "average": 4836,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 3400G": {
-      "average": 7452,
+      "average": 7443,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 7 5700G": {
-      "average": 21892,
+      "average": 21866,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 5500X3D": {
-      "average": 28839,
+      "average": 28804,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 5600GT": {
-      "average": 23029,
+      "average": 23001,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 4500": {
-      "average": 7452,
+      "average": 7401,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 9 5950X": {
-      "average": 40121,
+      "average": 40074,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 7 5700": {
-      "average": 14314,
+      "average": 14297,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 3 PRO": {
-      "average": 13977,
-      "count": 1,
-      "source": "KNS",
-      "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
-    },
-    "Ryzen 5 5500GT": {
-      "average": 19198,
-      "count": 1,
-      "source": "KNS",
-      "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
-    },
-    "Ryzen 5 5600XT": {
-      "average": 12756,
-      "count": 1,
-      "source": "KNS",
-      "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
-    },
-    "Ryzen 7 PRO": {
-      "average": 22818,
+      "average": 12342,
       "count": 2,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
-    "Ryzen 3 4300G": {
-      "average": 11409,
+    "Ryzen 5 5500GT": {
+      "average": 19175,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
+    },
+    "Ryzen 5 5600XT": {
+      "average": 12741,
+      "count": 1,
+      "source": "KNS",
+      "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
+      "date": "2026-12-08"
+    },
+    "Ryzen 7 PRO": {
+      "average": 22791,
+      "count": 2,
+      "source": "KNS",
+      "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
+      "date": "2026-12-08"
+    },
+    "Ryzen 3 4300G": {
+      "average": 11396,
+      "count": 1,
+      "source": "KNS",
+      "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
+      "date": "2026-12-08"
     },
     "Ryzen 7 9800X3D": {
-      "average": 42058,
+      "average": 42008,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 7500F": {
-      "average": 12883,
+      "average": 12867,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 7 9700X": {
-      "average": 24460,
+      "average": 24431,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 7600X": {
-      "average": 16419,
+      "average": 16400,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 9 7900X": {
-      "average": 38606,
+      "average": 38560,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 7 7700": {
-      "average": 18819,
+      "average": 18796,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 9 9900X": {
-      "average": 37932,
+      "average": 37887,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 7600": {
-      "average": 19198,
+      "average": 19175,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 9600X": {
-      "average": 18229,
+      "average": 18208,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 9 9950X": {
-      "average": 46647,
+      "average": 46591,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 8400F": {
-      "average": 9894,
+      "average": 9882,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 7 8700F": {
-      "average": 14314,
+      "average": 14297,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 9 9900X3D": {
-      "average": 51025,
+      "average": 51301,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 9 7950X3D": {
-      "average": 59361,
+      "average": 59291,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 7 8700G": {
-      "average": 24671,
+      "average": 24641,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 8500G": {
-      "average": 11914,
+      "average": 11900,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 8600G": {
-      "average": 15830,
+      "average": 15811,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 9 9850X3D": {
-      "average": 47910,
+      "average": 47222,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 7400F": {
-      "average": 13219,
+      "average": 13204,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 9 9950X3D2": {
-      "average": 98472,
+      "average": 98523,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 9500F": {
-      "average": 14988,
+      "average": 14970,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 7500X3D": {
-      "average": 25428,
+      "average": 25398,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "Ryzen 5 PRO": {
-      "average": 16587,
+      "average": 16568,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     }
   }
 }
