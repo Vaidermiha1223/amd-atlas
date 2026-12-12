@@ -1,36 +1,34 @@
 {
-  "date": "2026-12-11",
-  "updatedAt": "2026-12-11T19:43:52.029Z",
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12T18:24:58.850Z",
   "prices": {
     "RX 9060 XT 16 ГБ": {
-      "average": 111633,
-      "count": 13,
-      "source": "KNS + GpuPrices",
-      "url": "https://www.kns.ru/catalog/komplektuyuschie/videokarty/_graficheskij-protsessor_rx-9060-xt/",
-      "additionalUrl": "https://www.gpuprices.ru/series/rx-9060-xt",
-      "date": "2026-12-11"
+      "average": 110194,
+      "count": 5,
+      "source": "GpuPrices",
+      "url": "https://www.gpuprices.ru/series/rx-9060-xt",
+      "date": "2026-12-12"
     },
     "RX 9060 XT 8 ГБ": {
-      "average": 69520,
-      "count": 2,
-      "source": "KNS + GpuPrices",
-      "url": "https://www.kns.ru/catalog/komplektuyuschie/videokarty/_graficheskij-protsessor_rx-9060-xt/",
-      "additionalUrl": "https://www.gpuprices.ru/series/rx-9060-xt",
-      "date": "2026-12-11"
+      "average": 70650,
+      "count": 1,
+      "source": "GpuPrices",
+      "url": "https://www.gpuprices.ru/series/rx-9060-xt",
+      "date": "2026-12-12"
     },
     "RX 9070": {
-      "average": 128960,
+      "average": 141290,
       "count": 1,
-      "url": "https://www.kns.ru/catalog/komplektuyuschie/videokarty/_graficheskij-protsessor_rx-9070/",
-      "date": "2026-12-02"
+      "source": "GpuPrices",
+      "url": "https://www.gpuprices.ru/series/rx-9070",
+      "date": "2026-12-12"
     },
     "RX 9070 XT": {
-      "average": 160815,
-      "count": 7,
-      "source": "KNS + GpuPrices",
-      "url": "https://www.kns.ru/catalog/komplektuyuschie/videokarty/_graficheskij-protsessor_rx-9070-xt/",
-      "additionalUrl": "https://www.gpuprices.ru/series/rx-9070-xt",
-      "date": "2026-12-11"
+      "average": 160363,
+      "count": 3,
+      "source": "GpuPrices",
+      "url": "https://www.gpuprices.ru/series/rx-9070-xt",
+      "date": "2026-12-12"
     },
     "RX 9060": {
       "average": 72523,
