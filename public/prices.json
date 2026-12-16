@@ -1,31 +1,32 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-15T23:18:45.200Z",
+  "updatedAt": "2026-12-16T14:30:02.045Z",
   "prices": {
     "RX 9060 XT 16 ГБ": {
-      "average": 109075,
-      "count": 9,
+      "average": 108748,
+      "count": 7,
       "source": "KNS + GpuPrices",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/videokarty/_graficheskij-protsessor_rx-9060-xt/",
       "additionalUrl": "https://www.gpuprices.ru/series/rx-9060-xt",
       "date": "2026-12-16"
     },
     "RX 9060 XT 8 ГБ": {
-      "average": 71233,
-      "count": 1,
-      "source": "KNS",
+      "average": 74492,
+      "count": 2,
+      "source": "KNS + GpuPrices",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/videokarty/_graficheskij-protsessor_rx-9060-xt/",
+      "additionalUrl": "https://www.gpuprices.ru/series/rx-9060-xt",
       "date": "2026-12-16"
     },
     "RX 9070": {
-      "average": 141330,
+      "average": 142510,
       "count": 1,
       "source": "GpuPrices",
       "url": "https://www.gpuprices.ru/series/rx-9070",
       "date": "2026-12-16"
     },
     "RX 9070 XT": {
-      "average": 165510,
+      "average": 165080,
       "count": 7,
       "source": "KNS + GpuPrices",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/videokarty/_graficheskij-protsessor_rx-9070-xt/",
@@ -105,7 +106,7 @@
       "date": "2026-12-16"
     },
     "Ryzen 5 5600GT": {
-      "average": 23071,
+      "average": 23029,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
@@ -140,7 +141,7 @@
       "date": "2026-12-16"
     },
     "Ryzen 5 5500GT": {
-      "average": 19198,
+      "average": 19156,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am4/",
@@ -189,7 +190,7 @@
       "date": "2026-12-16"
     },
     "Ryzen 5 7600X": {
-      "average": 16966,
+      "average": 16924,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
@@ -280,7 +281,7 @@
       "date": "2026-12-16"
     },
     "Ryzen 5 8600G": {
-      "average": 16251,
+      "average": 16209,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
@@ -343,7 +344,7 @@
       "date": "2026-12-16"
     },
     "Ryzen 9 9950X3D": {
-      "average": 68118,
+      "average": 67992,
       "count": 1,
       "source": "KNS",
       "url": "https://www.kns.ru/catalog/komplektuyuschie/protsessory/amd/_socket_am5/",
